@@ -1,0 +1,8 @@
+# Downloaded transcripts belong to their publisher: never commit them.
+data/
+transcripts/
+*.txt
+index.csv
+.DS_Store
+.Rhistory
+.Rproj.user/
